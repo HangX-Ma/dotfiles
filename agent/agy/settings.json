@@ -1,0 +1,14 @@
+{
+  "model": "Gemini 4 Hydrogen (Medium)",
+  "notifications": true,
+  "trustedWorkspaces": [
+    "/home/contour",
+    "/home/contour/tools",
+    "/home/contour/tools/dotfiles"
+  ],
+  "usageIndicators": [
+    "context",
+    "quota",
+    "reset"
+  ]
+}
