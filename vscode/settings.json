@@ -20,12 +20,14 @@
 
     //? vim options start
     "vim.useSystemClipboard": true,     // use system clipboard as vim registers
-    "vim.useCtrlKeys": true,            // vim will take over <C-any> rather than vscode
+    "vim.useCtrlKeys": true,            // vim handles <C-*> keys unless overridden in vim.handleKeys
+    "vim.incsearch": true,              // jump to matches while typing
     "vim.hlsearch": true,               // highlight all matched text
-    "vim.smartcase": true,              // This group will cause case sensitive when only one capital character exists
+    "vim.smartcase": true,              // case-sensitive search when pattern contains uppercase
     "vim.ignorecase": true,
     "vim.leader": "<space>",            // bind the 'leader' key
     "vim.highlightedyank.enable": true, // highlight when yanking
+    "vim.highlightedyank.duration": 200,
     "vim.normalModeKeyBindingsNonRecursive": [
     // Normal Mode non-recursive Keybindings
         { // cancel highlight
@@ -55,8 +57,8 @@
     "vim.insertModeKeyBindings": [],
     // Command Mode non-recursive Keybindings
     "vim.commandLineModeKeyBindingsNonRecursive": [],
-    // Visual Mode Keybindings
-    "vim.visualModeKeyBindings": [
+    // Visual Mode non-recursive Keybindings
+    "vim.visualModeKeyBindingsNonRecursive": [
         { // indent line
             "before": [">"],
             "commands": ["editor.action.indentLines"]
@@ -79,10 +81,14 @@
     "vim.surround": true,
     "vim.camelCaseMotion.enable": true,
 
-    /* automatically switch input method */
-    "vim.autoSwitchInputMethod.enable": true,
-    "vim.autoSwitchInputMethod.defaultIM": "1033", // 这里输入你刚刚获得的英文输入法名称
-    "vim.autoSwitchInputMethod.obtainIMCmd": "C:/Users/Master/scoop/apps/im-select/current/im-select.exe",
-    "vim.autoSwitchInputMethod.switchIMCmd": "C:/Users/Master/scoop/apps/im-select/current/im-select.exe {im}"
+    /* automatically switch input method (requires im-select on PATH)
+     * Windows: defaultIM "1033", cmd "im-select.exe"
+     * macOS:   defaultIM "com.apple.keylayout.ABC", cmd "im-select"
+     * Linux:   use fcitx5-remote / ibus instead
+     */
+    "vim.autoSwitchInputMethod.enable": false,
+    "vim.autoSwitchInputMethod.defaultIM": "1033",
+    "vim.autoSwitchInputMethod.obtainIMCmd": "im-select",
+    "vim.autoSwitchInputMethod.switchIMCmd": "im-select {im}"
     //? vim emulated plugins end
 }

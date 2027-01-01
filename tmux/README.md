@@ -4,9 +4,10 @@ A small, opinionated tmux config plus a one-shot installer.
 
 ## What's in `tmux.conf`
 
-- **Vi-style copy mode** — `prefix + [` (or `prefix + Esc`) → `v` start
+- **Vi-style copy mode** — `prefix + [` → `v` start
   selection → `C-v` toggle rectangle → `y` yank to system clipboard. Works
-  with or without plugins.
+  with or without plugins. (`prefix + Esc` is intentionally left unbound to
+  avoid accidental entry.)
 - **TPM + plugins** (auto-loaded when `~/.tmux/plugins/tpm` exists):
   - `tmux-plugins/tmux-sensible` — sane defaults (escape-time, focus-events,
     history-limit, etc).

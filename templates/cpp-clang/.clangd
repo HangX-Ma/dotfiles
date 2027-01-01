@@ -1,0 +1,27 @@
+# Ref: https://clangd.llvm.org/config
+CompileFlags:
+  # Default C++17 flags & warnings (prefer compile_commands.json when available)
+  Add: [-std=c++17, -Wall, -Wextra, -Wno-missing-prototypes]
+
+Index:
+  Background: Build
+
+Diagnostics:
+  ClangTidy:
+    FastCheckFilter: Loose
+  UnusedIncludes: Strict
+
+InlayHints:
+  Enabled: true
+  ParameterNames: true
+  DeducedTypes: true
+  Designators: true
+
+Hover:
+  ShowAKA: true
+---
+# Treat standalone C++ headers as C++ without breaking .c files
+If:
+  PathMatch: .*\.(hpp|hh|hxx)$
+CompileFlags:
+  Add: [-xc++]

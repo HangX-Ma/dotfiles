@@ -1,24 +1,20 @@
 {
-    // Clang + Clangd + LLDB
-    // - <https://blog.csdn.net/tyKuGengty/article/details/120119820>
-    // - <https://github.com/Pokerpoke/LeetCode>
-    /* CLANG */
+    // Clang + Clangd + LLDB workspace template
+    /* CLANGD */
     "clangd.arguments": [
         "--background-index",
         "-j=8",
         "--enable-config",
         "--all-scopes-completion",
         "--completion-style=bundled",
-        "--enable-config",
         "--pretty",
         "--clang-tidy",
-        "--log=verbose",
         "--header-insertion=iwyu",
         "--header-insertion-decorators",
         "--compile-commands-dir=${workspaceFolder}/build",
-        "--query-driver=/usr/bin/clang++-14*",
+        "--query-driver=/usr/bin/clang++*,/usr/bin/g++*",
         "--pch-storage=memory",
-        "--malloc-trim",
+        "--malloc-trim"
     ],
     "clangd.fallbackFlags": [
         "--target=x86_64-pc-linux-gnu"
@@ -36,9 +32,9 @@
     "lldb.evaluateForHovers": true,
     "lldb.launch.expressions": "simple",
     "lldb.showDisassembly": "never",
-    "lldb.verboseLogging": true,
+    "lldb.verboseLogging": false,
 
-    /* OUTPUT WINDOWS */
+    /* OUTPUT & FONTS */
     "[Log]": {
         "editor.fontSize": 15
     },

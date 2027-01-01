@@ -1,3 +1,6 @@
+# Catppuccin Mocha theme for Yazi (schema targets Yazi 0.3.x;
+# note: Yazi 25.2+ renames [manager] -> [mgr] and [select] -> [pick]).
+
 [manager]
 cwd = { fg = "#94e2d5" }
 
@@ -64,6 +67,24 @@ border   = { fg = "#89b4fa" }
 active   = { fg = "#f5c2e7" }
 inactive = {}
 
+[confirm]
+border  = { fg = "#89b4fa" }
+title   = { fg = "#89b4fa" }
+content = {}
+list    = {}
+btn_yes = { reversed = true }
+btn_no  = {}
+
+[completion]
+border   = { fg = "#89b4fa" }
+active   = { reversed = true }
+inactive = {}
+
+[notify]
+title_info  = { fg = "#a6e3a1" }
+title_warn  = { fg = "#f9e2af" }
+title_error = { fg = "#f38ba8" }
+
 [tasks]
 border  = { fg = "#89b4fa" }
 title   = {}
@@ -100,8 +121,11 @@ rules = [
 	{ mime = "application/x-tar",           fg = "#f5c2e7" },
 	{ mime = "application/x-bzip",          fg = "#f5c2e7" },
 	{ mime = "application/x-bzip2",         fg = "#f5c2e7" },
+	{ mime = "application/x-xz",            fg = "#f5c2e7" },
+	{ mime = "application/zstd",            fg = "#f5c2e7" },
 	{ mime = "application/x-7z-compressed", fg = "#f5c2e7" },
 	{ mime = "application/x-rar",           fg = "#f5c2e7" },
+	{ mime = "application/vnd.rar",         fg = "#f5c2e7" },
 
 	# Fallback
 	{ name = "*", fg = "#cdd6f4" },

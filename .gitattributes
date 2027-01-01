@@ -1,0 +1,10 @@
+# Normalize text files to LF across Linux, macOS, and Windows
+* text=auto eol=lf
+
+*.sh         text eol=lf
+*.lua        text eol=lf
+*.toml       text eol=lf
+*.json       text eol=lf
+*.conf       text eol=lf
+*.mxtcolors  text eol=lf
+*.tmTheme    text eol=lf

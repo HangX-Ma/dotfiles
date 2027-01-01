@@ -1,4 +1,4 @@
-// Place your key bindings in this file to override the defaultsauto[]
+// Place your key bindings in this file to override the defaults
 [
     /* SIDE BAR COMMAND */
     { // toggle sidebar visibility
@@ -62,32 +62,32 @@
     { // collapse the explorer folder
     "key": "z",
     "command": "workbench.files.action.collapseExplorerFolders",
-    "when": " explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus "
+    "when": "explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
     },
     { // create a new file
     "key": "a",
     "command": "explorer.newFile",
-    "when": " explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus "
+    "when": "explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
     },
     { // create a new folder
     "key": "o",
     "command": "explorer.newFolder",
-    "when": " explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus "
+    "when": "explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
     },
     { // refresh the file explorer
     "key": "f",
     "command": "workbench.files.action.refreshFilesExplorer",
-    "when": " explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus "
+    "when": "explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
     },
     { // rename files or folders
     "key": "r",
     "command": "renameFile",
-    "when": " explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus "
+    "when": "explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
     },
     { // delete files or folders
     "key": "d",
     "command": "deleteFile",
-    "when": " explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus "
+    "when": "explorerViewletVisible && filesExplorerFocus && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
     },
     { // cut files or folders
     "key": "x",
@@ -116,13 +116,11 @@
     },
     { // focus timeline view
     "key": "ctrl+k t",
-    "command": "timeline.focus",
-    "when": "workbench.explorer.openEditorsView.active"
+    "command": "timeline.focus"
     },
     { // focus outline view
     "key": "ctrl+k o",
-    "command": "outline.focus",
-    "when": "workbench.explorer.openEditorsView.active"
+    "command": "outline.focus"
     },
 
 
@@ -294,20 +292,18 @@
     },
     { // toggle output panel
     "key": "ctrl+l 2",
-    "command": "workbench.action.output.toggleOutput",
-    "when": "workbench.panel.output.active"
+    "command": "workbench.action.output.toggleOutput"
     },
     { // toggle terminal panel
     "key": "ctrl+l 3",
     "command": "workbench.action.terminal.toggleTerminal",
-    "when": "terminal.active"
+    "when": "terminalProcessSupported"
     },
-    { // toggle debug control panel
+    { // toggle debug console panel
     "key": "ctrl+l 4",
-    "command": "workbench.debug.action.toggleRepl",
-    "when": "workbench.panel.repl.view.active"
+    "command": "workbench.debug.action.toggleRepl"
     },
-    { // toggle gitlen panel
+    { // toggle GitLens panel
     "key": "ctrl+l 5",
     "command": "workbench.view.extension.gitlensPanel"
     },
@@ -362,7 +358,7 @@
     "command": "bookmarks.jumpToNext",
     "when": "editorTextFocus"
     },
-    { // jump to next bookmark
+    { // jump to previous bookmark
     "key": "ctrl+m p",
     "command": "bookmarks.jumpToPrevious",
     "when": "editorTextFocus"

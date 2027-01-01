@@ -1,0 +1,105 @@
+" ============================================================================
+" IdeaVim Configuration
+" Docs: https://jb.gg/abva4t | Plugins: https://jb.gg/ideavim-plugins
+" Note: List available IDE actions via `:actionlist`
+" ============================================================================
+let mapleader = ' '
+
+" Core Vim options
+set scrolloff=5
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+set showmode
+set number
+set relativenumber
+set clipboard+=unnamed,unnamedplus
+
+" IdeaVim-specific options
+set keep-english-in-normal
+set ideajoin
+set idearefactormode=keep
+
+" ============================================================================
+" Emulated Plugins
+" ============================================================================
+Plug 'easymotion/vim-easymotion'
+Plug 'preservim/nerdtree'
+Plug 'tpope/vim-surround'
+Plug 'justinmk/vim-sneak'
+Plug 'michaeljsmith/vim-indent-object'
+" Plug 'mg979/vim-visual-multi', {'branch': 'master'}
+Plug 'tpope/vim-commentary'
+Plug 'machakann/vim-highlightedyank'
+
+let g:highlightedyank_highlight_duration = '200'
+set quickscope
+
+" ============================================================================
+" Core Mappings
+" ============================================================================
+" Clear highlighted search result
+nnoremap <Leader>nh :nohlsearch<CR>
+
+" Keep visual selection when indenting
+vnoremap < <gv
+vnoremap > >gv
+
+" Quit / Save
+nnoremap <Leader>q  :q<CR>
+nnoremap <Leader>Q  :qa!<CR>
+nnoremap <Leader>x  :x<CR>
+
+" Switch tabs
+nnoremap tn gt
+nnoremap tp gT
+
+" CamelCaseMotion simulation
+map <Leader>w [w
+map <Leader>e ]w
+map <Leader>b [b
+
+" ============================================================================
+" IDE Actions (<Action>(...) avoids command-line flicker)
+" ============================================================================
+" Search
+nmap <Leader>fe <Action>(SearchEverywhere)
+nmap <Leader>fu <Action>(FindUsages)
+nmap <Leader>/  <Action>(Find)
+
+" Navigation & Go-To
+nmap <Leader>ga <Action>(GotoAction)
+nmap <Leader>gc <Action>(GotoClass)
+nmap <Leader>gd <Action>(GotoDeclaration)
+nmap <Leader>gf <Action>(GotoFile)
+nmap <Leader>gh <Action>(ShowUsages)
+nmap <Leader>gi <Action>(GotoImplementation)
+nmap <Leader>gs <Action>(GotoSymbol)
+nmap <Leader>gt <Action>(GotoTest)
+
+nmap <C-o> <Action>(Back)
+nmap <C-i> <Action>(Forward)
+
+" Diagnostics (aligned with vscode-vim)
+nmap g[ <Action>(GotoPreviousError)
+nmap g] <Action>(GotoNextError)
+
+" Refactor & Format
+nmap <Leader>re <Action>(RenameElement)
+nmap <Leader>rf <Action>(RenameFile)
+nmap <Leader>fm <Action>(ReformatCode)
+
+" Toggles & Tools
+nmap <Leader>ta <Action>(Annotate)
+nmap <Leader>tb <Action>(ToggleLineBreakpoint)
+nmap <Leader>tm <Action>(ToggleBookmark)
+nmap <Leader>tp <Action>(ActivateProjectToolWindow)
+
+" ============================================================================
+" NERDTree
+" ============================================================================
+nnoremap <Leader>nf :NERDTreeFocus<CR>
+nnoremap <Leader>nt :NERDTreeToggle<CR>
+nnoremap <Leader>ns :NERDTreeFind<CR>
+nnoremap <Leader>nc :NERDTreeClose<CR>

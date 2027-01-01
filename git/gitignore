@@ -1,0 +1,114 @@
+# ==============================================================================
+# Global / Template .gitignore
+# To use globally: git config --global core.excludesFile ~/.gitignore_global
+# ==============================================================================
+
+# --- OS metadata ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editors & temporary/backup files ---
+*~
+~*
+*.bak
+*.tmp
+*.orig
+.*.sw?
+.sw?
+.netrwhist
+Session.vim
+*.kate-swp
+.#kate-*
+*.sublime-workspace
+*.sublime-project
+
+# --- IDEs ---
+.idea/
+*.iml
+.vscode/
+.vs/
+*.user
+.kdev4
+*.kdev4
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+.cproject
+.pydevproject
+.autotools
+.wtpmodules
+.loadpath
+.recommenders/
+.externalToolBuilders/
+.factorypath
+.buildpath
+.target
+.tern-project
+.texlipse
+.springBeans
+*.launch
+local.properties
+
+# --- Tags, cscope & LSP caches ---
+tags
+TAGS
+GPATH
+GRTAGS
+GSYMS
+GTAGS
+cscope.files
+cscope.out
+compile_commands.json
+.cache/
+.clangd/
+
+# --- C / C++ & build artifacts ---
+build/
+cmake-build-*/
+cmake_build/
+.cmake_build/
+.build_debug/
+.build_release/
+Debug/
+Release/
+bin/
+tmp/
+a.out
+*.o
+*.lo
+*.la
+*.slo
+*.lai
+*.cuo
+*.a
+*.so
+*.dylib
+*.bin
+*.testbin
+*.gcno
+*.gcda
+.dirstamp
+.deps/
+.libs/
+autom4te.cache/
+autoconf/aclocal.m4
+autoconf/autom4te.cache/
+
+# --- Python / Java / MATLAB ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.class
+*.mex*
+
+# --- Misc / tooling ---
+.gitusers
+.vagrant/
+doxygen/
+_site/
+docs/_site/
+docs/gathered/

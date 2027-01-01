@@ -1,0 +1,53 @@
+# Based on Apache Arrow / Terrier clang-tidy rules, updated for modern LLVM.
+---
+Checks: '
+  bugprone-*,
+  clang-analyzer-*,
+  google-*,
+  modernize-*,
+  performance-*,
+  portability-*,
+  readability-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-exception-escape,
+  -bugprone-implicit-widening-of-multiplication-result,
+  -bugprone-narrowing-conversions,
+  -bugprone-reserved-identifier,
+  -bugprone-signed-char-misuse,
+  -bugprone-suspicious-include,
+  -bugprone-unhandled-self-assignment,
+  -clang-analyzer-cplusplus.NewDelete,
+  -clang-analyzer-cplusplus.NewDeleteLeaks,
+  -clang-analyzer-security.insecureAPI.rand,
+  -clang-diagnostic-implicit-int-float-conversion,
+  -google-readability-avoid-underscore-in-googletest-name,
+  -modernize-avoid-c-arrays,
+  -modernize-use-nodiscard,
+  -modernize-use-trailing-return-type,
+  -readability-convert-member-functions-to-static,
+  -readability-function-cognitive-complexity,
+  -readability-identifier-length,
+  -readability-magic-numbers,
+  -readability-make-member-function-const,
+  -readability-qualified-auto,
+  -readability-redundant-access-specifiers,
+'
+CheckOptions:
+  readability-identifier-naming.ClassCase:           CamelCase
+  readability-identifier-naming.ClassMethodCase:     camelBack
+  readability-identifier-naming.ClassMemberCase:     lower_case
+  readability-identifier-naming.ClassMemberSuffix:   _
+  readability-identifier-naming.EnumCase:            CamelCase
+  readability-identifier-naming.FunctionCase:        camelBack
+  readability-identifier-naming.GlobalConstantCase:  UPPER_CASE
+  readability-identifier-naming.MemberCase:          lower_case
+  readability-identifier-naming.PrivateMemberSuffix: _
+  readability-identifier-naming.NamespaceCase:       lower_case
+  readability-identifier-naming.StructCase:          CamelCase
+  readability-identifier-naming.UnionCase:           CamelCase
+  readability-identifier-naming.VariableCase:        lower_case
+  readability-identifier-naming.MacroDefinitionCase: UPPER_CASE
+
+# Match project headers under src/, include/, or test/ (adjust per repo)
+HeaderFilterRegex: '(src|include|test)/.*'
+# WarningsAsErrors: '*'
